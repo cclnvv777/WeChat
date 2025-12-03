@@ -1,0 +1,1919 @@
+﻿  Generate moc_predefs.h
+   Qt/MSBuild: 3.4.1.0
+  Reading Qt configuration (C:/Qt2/5.14.2/5.14.2/msvc2017_64/bin/qmake)
+   Qt: 5.14.2
+  Uic'ing adduseritem.ui...
+  Uic'ing applyfriend.ui...
+  Uic'ing applyfrienditem.ui...
+  Uic'ing applyfriendpage.ui...
+  Uic'ing authenfriend.ui...
+  Uic'ing chatdialog.ui...
+  Uic'ing chatpage.ui...
+  Uic'ing chatuserwid.ui...
+  Uic'ing conuseritem.ui...
+  Uic'ing findfaildlg.ui...
+  Uic'ing findsuccessdlg.ui...
+  Uic'ing friendinfopage.ui...
+  Uic'ing friendlabel.ui...
+  Uic'ing grouptipitem.ui...
+  Uic'ing loadingdlg.ui...
+  Uic'ing logindialog.ui...
+  Uic'ing mainwindow.ui...
+  Uic'ing registerdialog.ui...
+  Uic'ing resetdialog.ui...
+  Uic'ing userinfopage.ui...
+  Rcc'ing rc.qrc...
+  Moc'ing adduseritem.h...
+  Moc'ing applyfriend.h...
+  Moc'ing applyfrienditem.h...
+  Moc'ing applyfriendlist.h...
+  Moc'ing applyfriendpage.h...
+  Moc'ing authenfriend.h...
+  Moc'ing bubbleframe.h...
+  Moc'ing chatdialog.h...
+  Moc'ing chatitembase.h...
+  Moc'ing chatpage.h...
+  Moc'ing chatuserlist.h...
+  Moc'ing chatuserwid.h...
+  Moc'ing chatview.h...
+  Moc'ing clickedbtn.h...
+  Moc'ing clickedlabel.h...
+  Moc'ing clickedoncelabel.h...
+  Moc'ing contactuserlist.h...
+  Moc'ing conuseritem.h...
+  Moc'ing customizeedit.h...
+  Moc'ing findfaildlg.h...
+  Moc'ing findsuccessdlg.h...
+  Moc'ing friendinfopage.h...
+  Moc'ing friendlabel.h...
+  Moc'ing grouptipitem.h...
+  Moc'ing httpmgr.h...
+  Moc'ing imagecropperdialog.h...
+  Moc'ing imagecropperlabel.h...
+  Moc'ing listitembase.h...
+  Moc'ing loadingdlg.h...
+  Moc'ing logindialog.h...
+  Moc'ing mainwindow.h...
+  Moc'ing messagetextedit.h...
+  Moc'ing picturebubble.h...
+  Moc'ing registerdialog.h...
+  Moc'ing resetdialog.h...
+  Moc'ing searchlist.h...
+  Moc'ing statewidget.h...
+  Moc'ing tcpmgr.h...
+  Moc'ing textbubble.h...
+  Moc'ing userinfopage.h...
+  Moc'ing usermgr.h...
+  adduseritem.cpp
+  applyfriend.cpp
+  applyfrienditem.cpp
+  applyfriendlist.cpp
+  applyfriendpage.cpp
+  authenfriend.cpp
+C:\Qt2\5.14.2\llfcchat\applyfriend.cpp(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  bubbleframe.cpp
+  chatdialog.cpp
+C:\Qt2\5.14.2\llfcchat\applyfriendlist.cpp(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  chatitembase.cpp
+  chatpage.cpp
+  chatuserlist.cpp
+C:\Qt2\5.14.2\llfcchat\applyfriendpage.cpp(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+C:\Qt2\5.14.2\llfcchat\authenfriend.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  chatuserwid.cpp
+  (编译源文件“authenfriend.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\chatdialog.cpp(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+C:\Qt2\5.14.2\llfcchat\chatuserlist.cpp(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+C:\Qt2\5.14.2\llfcchat\chatpage.cpp(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+C:\Qt2\5.14.2\llfcchat\global.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“chatitembase.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“adduseritem.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“applyfrienditem.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“applyfriend.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“applyfriendpage.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“authenfriend.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“bubbleframe.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“chatuserwid.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(102,19): error C2059: 语法错误:“,”
+  (编译源文件“adduseritem.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2143: 语法错误: 缺少“;”(在“}”的前面)
+  (编译源文件“adduseritem.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2238: 意外的标记位于“;”之前
+  (编译源文件“adduseritem.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(10,22): error C2061: 语法错误: 标识符“ListItemType”
+  (编译源文件“adduseritem.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(12,18): error C3646: “GetItemType”: 未知重写说明符
+  (编译源文件“adduseritem.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(12,29): error C2059: 语法错误:“(”
+  (编译源文件“adduseritem.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(12,31): error C2238: 意外的标记位于“;”之前
+  (编译源文件“adduseritem.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(16,18): error C3646: “_itemType”: 未知重写说明符
+  (编译源文件“adduseritem.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(102,19): error C2059: 语法错误:“,”
+  (编译源文件“applyfriendpage.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(16,27): error C4430: 缺少类型说明符 - 假定为 int。注意: C++ 不支持默认 int
+  (编译源文件“adduseritem.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2143: 语法错误: 缺少“;”(在“}”的前面)
+  (编译源文件“applyfriendpage.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2238: 意外的标记位于“;”之前
+  (编译源文件“applyfriendpage.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“applyfriendlist.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(10,22): error C2061: 语法错误: 标识符“ListItemType”
+  (编译源文件“applyfriendpage.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(12,18): error C3646: “GetItemType”: 未知重写说明符
+  (编译源文件“applyfriendpage.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(102,19): error C2059: 语法错误:“,”
+  (编译源文件“chatitembase.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2143: 语法错误: 缺少“;”(在“}”的前面)
+  (编译源文件“chatitembase.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2238: 意外的标记位于“;”之前
+  (编译源文件“chatitembase.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(12,29): error C2059: 语法错误:“(”
+  (编译源文件“applyfriendpage.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(12,31): error C2238: 意外的标记位于“;”之前
+  (编译源文件“applyfriendpage.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(16,18): error C3646: “_itemType”: 未知重写说明符
+  (编译源文件“applyfriendpage.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(16,27): error C4430: 缺少类型说明符 - 假定为 int。注意: C++ 不支持默认 int
+  (编译源文件“applyfriendpage.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(102,19): error C2059: 语法错误:“,”
+  (编译源文件“applyfriend.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2143: 语法错误: 缺少“;”(在“}”的前面)
+  (编译源文件“applyfriend.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2238: 意外的标记位于“;”之前
+  (编译源文件“applyfriend.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\adduseritem.cpp(9,17): error C2653: “ListItemType”: 不是类或命名空间名称
+C:\Qt2\5.14.2\llfcchat\adduseritem.cpp(9,31): error C2065: “ADD_USER_TIP_ITEM”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\global.h(102,19): error C2059: 语法错误:“,”
+  (编译源文件“applyfrienditem.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2143: 语法错误: 缺少“;”(在“}”的前面)
+  (编译源文件“applyfrienditem.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2238: 意外的标记位于“;”之前
+  (编译源文件“applyfrienditem.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(10,22): error C2061: 语法错误: 标识符“ListItemType”
+  (编译源文件“applyfrienditem.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(12,18): error C3646: “GetItemType”: 未知重写说明符
+  (编译源文件“applyfrienditem.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(12,29): error C2059: 语法错误:“(”
+  (编译源文件“applyfrienditem.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(12,31): error C2238: 意外的标记位于“;”之前
+  (编译源文件“applyfrienditem.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(16,18): error C3646: “_itemType”: 未知重写说明符
+  (编译源文件“applyfrienditem.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(16,27): error C4430: 缺少类型说明符 - 假定为 int。注意: C++ 不支持默认 int
+  (编译源文件“applyfrienditem.cpp”)
+  
+  chatview.cpp
+  clickedbtn.cpp
+C:\Qt2\5.14.2\llfcchat\global.h(102,19): error C2059: 语法错误:“,”
+  (编译源文件“bubbleframe.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2143: 语法错误: 缺少“;”(在“}”的前面)
+  (编译源文件“bubbleframe.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2238: 意外的标记位于“;”之前
+  (编译源文件“bubbleframe.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(102,19): error C2059: 语法错误:“,”
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\clickedbtn.cpp(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2143: 语法错误: 缺少“;”(在“}”的前面)
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(102,19): error C2059: 语法错误:“,”
+  (编译源文件“authenfriend.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2238: 意外的标记位于“;”之前
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2143: 语法错误: 缺少“;”(在“}”的前面)
+  (编译源文件“authenfriend.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2238: 意外的标记位于“;”之前
+  (编译源文件“authenfriend.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\applyfrienditem.cpp(9,17): error C2653: “ListItemType”: 不是类或命名空间名称
+C:\Qt2\5.14.2\llfcchat\applyfrienditem.cpp(9,31): error C2065: “APPLY_FRIEND_ITEM”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\global.h(102,19): error C2059: 语法错误:“,”
+  (编译源文件“applyfriendlist.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2143: 语法错误: 缺少“;”(在“}”的前面)
+  (编译源文件“applyfriendlist.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2238: 意外的标记位于“;”之前
+  (编译源文件“applyfriendlist.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(10,22): error C2061: 语法错误: 标识符“ListItemType”
+  (编译源文件“applyfriendlist.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(12,18): error C3646: “GetItemType”: 未知重写说明符
+  (编译源文件“applyfriendlist.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(12,29): error C2059: 语法错误:“(”
+  (编译源文件“applyfriendlist.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(12,31): error C2238: 意外的标记位于“;”之前
+  (编译源文件“applyfriendlist.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(16,18): error C3646: “_itemType”: 未知重写说明符
+  (编译源文件“applyfriendlist.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(16,27): error C4430: 缺少类型说明符 - 假定为 int。注意: C++ 不支持默认 int
+  (编译源文件“applyfriendlist.cpp”)
+  
+  clickedlabel.cpp
+C:\Qt2\5.14.2\llfcchat\applyfriendlist.cpp(15,1): error C1075: “{”: 未找到匹配令牌
+  clickedoncelabel.cpp
+  contactuserlist.cpp
+C:\Qt2\5.14.2\llfcchat\global.h(102,19): error C2059: 语法错误:“,”
+  (编译源文件“chatuserwid.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2143: 语法错误: 缺少“;”(在“}”的前面)
+  (编译源文件“chatuserwid.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2238: 意外的标记位于“;”之前
+  (编译源文件“chatuserwid.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(10,22): error C2061: 语法错误: 标识符“ListItemType”
+  (编译源文件“chatuserwid.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(12,18): error C3646: “GetItemType”: 未知重写说明符
+  (编译源文件“chatuserwid.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(12,29): error C2059: 语法错误:“(”
+  (编译源文件“chatuserwid.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(12,31): error C2238: 意外的标记位于“;”之前
+  (编译源文件“chatuserwid.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(16,18): error C3646: “_itemType”: 未知重写说明符
+  (编译源文件“chatuserwid.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(16,27): error C4430: 缺少类型说明符 - 假定为 int。注意: C++ 不支持默认 int
+  (编译源文件“chatuserwid.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\singleton.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“chatuserlist.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\singleton.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“applyfriend.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\contactuserlist.cpp(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+C:\Qt2\5.14.2\llfcchat\global.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“chatpage.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\chatuserwid.cpp(9,17): error C2653: “ListItemType”: 不是类或命名空间名称
+C:\Qt2\5.14.2\llfcchat\chatuserwid.cpp(9,31): error C2065: “CHAT_USER_ITEM”: 未声明的标识符
+  conuseritem.cpp
+C:\Qt2\5.14.2\llfcchat\singleton.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“authenfriend.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\chatdialog.h(44,16): error C3646: “_mode”: 未知重写说明符
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\chatdialog.h(44,21): error C4430: 缺少类型说明符 - 假定为 int。注意: C++ 不支持默认 int
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\chatdialog.h(45,16): error C3646: “_state”: 未知重写说明符
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\chatdialog.h(45,22): error C4430: 缺少类型说明符 - 假定为 int。注意: C++ 不支持默认 int
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“chatuserlist.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\applyfriend.cpp(19,35): error C2001: 常量中有换行符
+C:\Qt2\5.14.2\llfcchat\applyfriend.cpp(20,5): error C2146: 语法错误: 缺少“)”(在标识符“ui”的前面)
+C:\Qt2\5.14.2\llfcchat\applyfriend.cpp(20,5): error C2146: 语法错误: 缺少“;”(在标识符“ui”的前面)
+C:\Qt2\5.14.2\llfcchat\applyfriend.cpp(20,37): error C2001: 常量中有换行符
+C:\Qt2\5.14.2\llfcchat\applyfriend.cpp(22,2): error C2146: 语法错误: 缺少“)”(在标识符“ui”的前面)
+C:\Qt2\5.14.2\llfcchat\applyfriend.cpp(22,2): error C2146: 语法错误: 缺少“;”(在标识符“ui”的前面)
+C:\Qt2\5.14.2\llfcchat\applyfriend.cpp(31,67): error C3872: “0xe161”: 此字符不允许在标识符中使用
+C:\Qt2\5.14.2\llfcchat\applyfriend.cpp(31,67): error C3872: “0x2588”: 此字符不允许在标识符中使用
+C:\Qt2\5.14.2\llfcchat\applyfriend.cpp(31,36): error C3688: 文本后缀“go”无效；未找到文文本运算符或文本运算符模板“operator """"go”
+C:\Qt2\5.14.2\llfcchat\applyfriend.cpp(31,67): error C2146: 语法错误: 缺少“)”(在标识符“璇█寮€鍙戞寚鍗”的前面)
+C:\Qt2\5.14.2\llfcchat\applyfriend.cpp(32,72): error C2001: 常量中有换行符
+C:\Qt2\5.14.2\llfcchat\applyfriend.cpp(70,28): error C2065: “textWidth”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\applyfriend.cpp(78,54): error C2065: “textHeight”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\applyfriend.cpp(84,49): error C2065: “textWidth”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\applyfriend.cpp(84,60): error C2065: “textHeight”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\listitembase.h(10,22): error C2061: 语法错误: 标识符“ListItemType”
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(12,18): error C3646: “GetItemType”: 未知重写说明符
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(12,29): error C2059: 语法错误:“(”
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\applyfriend.cpp(213,27): error C2065: “MIN_APPLY_LABEL_ED_LEN”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\applyfriend.cpp(251,25): error C2065: “MIN_APPLY_LABEL_ED_LEN”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\listitembase.h(12,31): error C2238: 意外的标记位于“;”之前
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(16,18): error C3646: “_itemType”: 未知重写说明符
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(102,19): error C2059: 语法错误:“,”
+  (编译源文件“chatpage.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(16,27): error C4430: 缺少类型说明符 - 假定为 int。注意: C++ 不支持默认 int
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2143: 语法错误: 缺少“;”(在“}”的前面)
+  (编译源文件“chatpage.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2238: 意外的标记位于“;”之前
+  (编译源文件“chatpage.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\applyfriend.cpp(284,9): error C2065: “find_add”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\applyfriend.cpp(285,9): error C2065: “find_add”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\applyfriend.cpp(301,30): error C2065: “textWidth”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\applyfriend.cpp(304,50): error C2065: “textHeight”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\applyfriend.cpp(310,47): error C2065: “textWidth”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\applyfriend.cpp(310,58): error C2065: “textHeight”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\applyfriend.cpp(313,40): error C2065: “textHeight”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\applyfriend.cpp(314,50): error C2065: “textHeight”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\applyfriend.cpp(423,9): error C2065: “find_add”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\applyfriend.cpp(424,9): error C2065: “find_add”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\applyfriend.cpp(440,27): error C2065: “textWidth”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\applyfriend.cpp(443,44): error C2065: “textHeight”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\applyfriend.cpp(449,45): error C2065: “textWidth”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\applyfriend.cpp(449,55): error C2065: “textHeight”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\applyfriend.cpp(452,40): error C2065: “textHeight”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\applyfriend.cpp(453,50): error C2065: “textHeight”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\authenfriend.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“applyfriendpage.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\singleton.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“applyfriendpage.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(18,35): error C2001: 常量中有换行符
+C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(19,5): error C2146: 语法错误: 缺少“)”(在标识符“ui”的前面)
+C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(19,5): error C2146: 语法错误: 缺少“;”(在标识符“ui”的前面)
+C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(19,37): error C2001: 常量中有换行符
+C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(21,5): error C2146: 语法错误: 缺少“)”(在标识符“ui”的前面)
+C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(21,5): error C2146: 语法错误: 缺少“;”(在标识符“ui”的前面)
+C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(30,88): error C3872: “0xe161”: 此字符不允许在标识符中使用
+C:\Qt2\5.14.2\llfcchat\searchlist.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(30,88): error C3872: “0x2588”: 此字符不允许在标识符中使用
+C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(30,57): error C3688: 文本后缀“go”无效；未找到文文本运算符或文本运算符模板“operator """"go”
+C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(30,88): error C2146: 语法错误: 缺少“)”(在标识符“璇█寮€鍙戞寚鍗”的前面)
+C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(31,96): error C2001: 常量中有换行符
+C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(37,74): error C2039: "SlotLabelTextChange": 不是 "AuthenFriend" 的成员
+  C:\Qt2\5.14.2\llfcchat\authenfriend.h(13,7):
+  参见“AuthenFriend”的声明
+  
+C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(37,74): error C2065: “SlotLabelTextChange”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\ui_chatdialog.h(240,1): error C2059: 语法错误:“namespace”
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\ui_chatdialog.h(240,14): error C2334: “{”的前面有意外标记；跳过明显的函数体
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(38,78): error C2039: "SlotLabelEditFinished": 不是 "AuthenFriend" 的成员
+  C:\Qt2\5.14.2\llfcchat\authenfriend.h(13,7):
+  参见“AuthenFriend”的声明
+  
+C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(38,78): error C2065: “SlotLabelEditFinished”: 未声明的标识符
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtWidgets\qaction.h(217,25): error C2804: 二进制“operator <<”的参数太多
+  (编译源文件“chatdialog.cpp”)
+  
+  customizeedit.cpp
+C:\Qt2\5.14.2\llfcchat\chatuserwid.h(7,1): error C2059: 语法错误:“namespace”
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\chatuserwid.h(7,14): error C2334: “{”的前面有意外标记；跳过明显的函数体
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\chatuserwid.h(25,9): error C2039: "ChatUserWid": 不是 "Ui" 的成员
+  (编译源文件“chatdialog.cpp”)
+  C:\Qt2\5.14.2\llfcchat\loadingdlg.h(6,11):
+  参见“Ui”的声明
+  
+C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(66,66): error C2039: "SlotChangeFriendLabelByTip": 不是 "AuthenFriend" 的成员
+  C:\Qt2\5.14.2\llfcchat\authenfriend.h(13,7):
+  参见“AuthenFriend”的声明
+  
+C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(66,66): error C2065: “SlotChangeFriendLabelByTip”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(69,34): error C2065: “textWidth”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(77,54): error C2065: “textHeight”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(83,49): error C2065: “textWidth”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(83,60): error C2065: “textHeight”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\global.h(102,19): error C2059: 语法错误:“,”
+  (编译源文件“chatuserlist.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\__msvc_int128.hpp(40,1): error C2059: 语法错误:“namespace”
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2143: 语法错误: 缺少“;”(在“}”的前面)
+  (编译源文件“chatuserlist.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\__msvc_int128.hpp(40,1): error C2334: “{”的前面有意外标记；跳过明显的函数体
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2238: 意外的标记位于“;”之前
+  (编译源文件“chatuserlist.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(159,66): error C2039: "SlotChangeFriendLabelByTip": 不是 "AuthenFriend" 的成员
+  C:\Qt2\5.14.2\llfcchat\authenfriend.h(13,7):
+  参见“AuthenFriend”的声明
+  
+C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(159,66): error C2065: “SlotChangeFriendLabelByTip”: 未声明的标识符
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\xfacet(22,1): error C2059: 语法错误:“namespace”
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\xfacet(22,1): error C2334: “{”的前面有意外标记；跳过明显的函数体
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\__msvc_xlocinfo_types.hpp(18,1): error C2059: 语法错误:“字符串”
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(208,27): error C2065: “MIN_APPLY_LABEL_ED_LEN”: 未声明的标识符
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\__msvc_xlocinfo_types.hpp(18,1): error C2334: “{”的前面有意外标记；跳过明显的函数体
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\ucrt\locale.h(18,1): error C2059: 语法错误:“字符串”
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\ucrt\locale.h(18,1): error C2334: “{”的前面有意外标记；跳过明显的函数体
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(245,28): error C2065: “MIN_APPLY_LABEL_ED_LEN”: 未声明的标识符
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\clocale(20,1): error C2059: 语法错误:“namespace”
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\clocale(20,1): error C2334: “{”的前面有意外标记；跳过明显的函数体
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\xlocinfo(25,1): error C2059: 语法错误:“字符串”
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\xlocinfo(25,1): error C2334: “{”的前面有意外标记；跳过明显的函数体
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\xlocinfo(84,1): error C2059: 语法错误:“字符串”
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\xlocinfo(84,1): error C2334: “{”的前面有意外标记；跳过明显的函数体
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\xlocinfo(107,1): error C2059: 语法错误:“namespace”
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\xlocinfo(107,1): error C2334: “{”的前面有意外标记；跳过明显的函数体
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\xlocale(24,1): error C2059: 语法错误:“namespace”
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\xlocale(24,1): error C2334: “{”的前面有意外标记；跳过明显的函数体
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\xiosbase(21,1): error C2059: 语法错误:“namespace”
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(10,22): error C2061: 语法错误: 标识符“ListItemType”
+  (编译源文件“chatpage.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\xiosbase(21,1): error C2334: “{”的前面有意外标记；跳过明显的函数体
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(12,18): error C3646: “GetItemType”: 未知重写说明符
+  (编译源文件“chatpage.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\streambuf(19,1): error C2059: 语法错误:“namespace”
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\streambuf(19,1): error C2334: “{”的前面有意外标记；跳过明显的函数体
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(12,29): error C2059: 语法错误:“(”
+  (编译源文件“chatpage.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(312,20): error C2039: "SlotChangeFriendLabelByTip": 不是 "AuthenFriend" 的成员
+  C:\Qt2\5.14.2\llfcchat\authenfriend.h(13,7):
+  参见“AuthenFriend”的声明
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(12,31): error C2238: 意外的标记位于“;”之前
+  (编译源文件“chatpage.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\xlocnum(24,1): error C2059: 语法错误:“字符串”
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(314,22): error C2065: “_add_labels”: 未声明的标识符
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\xlocnum(24,1): error C2334: “{”的前面有意外标记；跳过明显的函数体
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(16,18): error C3646: “_itemType”: 未知重写说明符
+  (编译源文件“chatpage.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(16,27): error C4430: 缺少类型说明符 - 假定为 int。注意: C++ 不支持默认 int
+  (编译源文件“chatpage.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(315,8): error C3536: “find_iter”: 初始化之前无法使用
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\xlocnum(37,1): error C2059: 语法错误:“namespace”
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(315,21): error C2065: “_add_labels”: 未声明的标识符
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\xlocnum(37,1): error C2334: “{”的前面有意外标记；跳过明显的函数体
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(321,9): error C3861: “addLabel”: 找不到标识符
+C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(327,9): error C3861: “SlotRemoveFriendLabel”: 找不到标识符
+C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(333,20): error C2039: "SlotLabelTextChange": 不是 "AuthenFriend" 的成员
+  C:\Qt2\5.14.2\llfcchat\authenfriend.h(13,7):
+  参见“AuthenFriend”的声明
+  
+C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(336,9): error C2065: “ui”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(337,9): error C2065: “ui”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(341,27): error C2065: “_tip_data”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\singleton.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“chatpage.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(341,46): error C2065: “_tip_data”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\applyfriendpage.cpp(35,47): error C2065: “head_i”: 未声明的标识符
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\ios(19,1): error C2059: 语法错误:“namespace”
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\ios(19,1): error C2334: “{”的前面有意外标记；跳过明显的函数体
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\random(33,1): error C2059: 语法错误:“namespace”
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\random(33,1): error C2334: “{”的前面有意外标记；跳过明显的函数体
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(341,22): error C2672: “std::find”: 未找到匹配的重载函数
+  C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\xutility(5824,19):
+  可能是“_FwdIt std::find(_ExPo &&,_FwdIt,_FwdIt,const _Ty &) noexcept”
+  	C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(341,22):
+  	“_FwdIt std::find(_ExPo &&,_FwdIt,_FwdIt,const _Ty &) noexcept”: 应输入 4 个参数，却提供了 2 个
+  C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\xutility(5812,31):
+  或    “_InIt std::find(_InIt,const _InIt,const _Ty &)”
+  	C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(341,22):
+  	“_InIt std::find(_InIt,const _InIt,const _Ty &)”: 应输入 3 个参数，却提供了 2 个
+  
+C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(342,9): error C3536: “iter”: 初始化之前无法使用
+C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(342,17): error C2065: “_tip_data”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(344,9): error C2065: “ui”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(345,9): error C2065: “ui”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(348,5): error C2065: “ui”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(349,5): error C2065: “ui”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\applyfriendpage.cpp(69,30): error C2065: “head_i”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(352,20): error C2039: "SlotLabelEditFinished": 不是 "AuthenFriend" 的成员
+  C:\Qt2\5.14.2\llfcchat\authenfriend.h(13,7):
+  参见“AuthenFriend”的声明
+  
+C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(354,5): error C2065: “ui”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\applyfriendpage.cpp(101,73): error C2065: “str_i”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(374,62): error C2039: "SlotChangeFriendLabelByTip": 不是 "AuthenFriend" 的成员
+  C:\Qt2\5.14.2\llfcchat\authenfriend.h(13,7):
+  参见“AuthenFriend”的声明
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qrandom.h(71,41): error C2039: "seed_seq": 不是 "std" 的成员
+  (编译源文件“chatdialog.cpp”)
+  C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\variant(31,1):
+  参见“std”的声明
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qrandom.h(71,41): error C2061: 语法错误: 标识符“seed_seq”
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qrandom.h(170,20): error C2039: "seed_seq": 不是 "std" 的成员
+  (编译源文件“chatdialog.cpp”)
+  C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\variant(31,1):
+  参见“std”的声明
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qrandom.h(170,20): error C2061: 语法错误: 标识符“seed_seq”
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qrandom.h(189,31): error C2039: "mersenne_twister_engine": 不是 "std" 的成员
+  (编译源文件“chatdialog.cpp”)
+  C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\variant(31,1):
+  参见“std”的声明
+  
+C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(380,30): error C2065: “textWidth”: 未声明的标识符
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qrandom.h(189,31): error C2061: 语法错误: 标识符“mersenne_twister_engine”
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(383,50): error C2065: “textHeight”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(389,48): error C2065: “textWidth”: 未声明的标识符
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qrandom.h(195,22): error C3646: “twister”: 未知重写说明符
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(389,58): error C2065: “textHeight”: 未声明的标识符
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qrandom.h(195,29): error C4430: 缺少类型说明符 - 假定为 int。注意: C++ 不支持默认 int
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qrandom.h(196,22): error C2143: 语法错误: 缺少“;”(在“&”的前面)
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qrandom.h(196,22): error C4430: 缺少类型说明符 - 假定为 int。注意: C++ 不支持默认 int
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qrandom.h(196,32): error C2334: “{”的前面有意外标记；跳过明显的函数体
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qrandom.h(197,28): error C4430: 缺少类型说明符 - 假定为 int。注意: C++ 不支持默认 int
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qrandom.h(197,28): error C2143: 语法错误: 缺少“;”(在“&”的前面)
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qrandom.h(197,44): error C2334: “{”的前面有意外标记；跳过明显的函数体
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qrandom.h(204,9): error C2327: “SearchList::QRandomGenerator::Storage::RandomEngine”: 不是类型名称、静态或枚举数
+  (编译源文件“chatdialog.cpp”)
+  C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qrandom.h(204,9):
+  参见“SearchList::QRandomGenerator::Storage::RandomEngine”的声明
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qrandom.h(204,9): error C2065: “RandomEngine”: 未声明的标识符
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(392,40): error C2065: “textHeight”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\authenfriend.cpp(393,50): error C2065: “textHeight”: 未声明的标识符
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qrandom.h(204,9): error C2923: "std::is_trivially_destructible": "RandomEngine" 不是参数 "_Ty" 的有效 模板 类型参数
+  (编译源文件“chatdialog.cpp”)
+  C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qrandom.h(204,9):
+  参见“RandomEngine”的声明
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qrandom.h(204,9): error C2955: “std::is_trivially_destructible”: 使用 类 模板 需要 模板 参数列表
+  (编译源文件“chatdialog.cpp”)
+  C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\type_traits(926,8):
+  参见“std::is_trivially_destructible”的声明
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qrandom.h(204,9): error C2039: "value": 不是 "std::is_trivially_destructible<_Ty>" 的成员
+  (编译源文件“chatdialog.cpp”)
+  C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\type_traits(926,8):
+  参见“std::is_trivially_destructible<_Ty>”的声明
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qrandom.h(204,9): error C2065: “value”: 未声明的标识符
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qrandom.h(233,29): error C2039: "seed_seq": 不是 "std" 的成员
+  (编译源文件“chatdialog.cpp”)
+  C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\variant(31,1):
+  参见“std”的声明
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qrandom.h(233,29): error C2061: 语法错误: 标识符“seed_seq”
+  (编译源文件“chatdialog.cpp”)
+  
+  findfaildlg.cpp
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qrandom.h(256,44): error C3254: “SearchList”: 类包含显式重写“system”，但并不从包含函数声明的接口派生
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qrandom.h(256,44): error C2838: “system”: 成员声明中的限定名称非法
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qrandom.h(261,44): error C3254: “SearchList”: 类包含显式重写“global”，但并不从包含函数声明的接口派生
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qrandom.h(261,44): error C2838: “global”: 成员声明中的限定名称非法
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qrandom.h(266,36): error C3254: “SearchList”: 类包含显式重写“securelySeeded”，但并不从包含函数声明的接口派生
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qrandom.h(266,36): error C2838: “securelySeeded”: 成员声明中的限定名称非法
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\grouptipitem.h(7,1): error C2059: 语法错误:“namespace”
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\grouptipitem.h(7,14): error C2334: “{”的前面有意外标记；跳过明显的函数体
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\grouptipitem.h(22,9): error C2039: "GroupTipItem": 不是 "Ui" 的成员
+  (编译源文件“chatdialog.cpp”)
+  C:\Qt2\5.14.2\llfcchat\loadingdlg.h(6,11):
+  参见“Ui”的声明
+  
+C:\Qt2\5.14.2\llfcchat\conuseritem.h(8,1): error C2059: 语法错误:“namespace”
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\conuseritem.h(8,14): error C2334: “{”的前面有意外标记；跳过明显的函数体
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\conuseritem.h(26,9): error C2039: "ConUserItem": 不是 "Ui" 的成员
+  (编译源文件“chatdialog.cpp”)
+  C:\Qt2\5.14.2\llfcchat\loadingdlg.h(6,11):
+  参见“Ui”的声明
+  
+C:\Qt2\5.14.2\llfcchat\lineitem.h(7,1): error C2059: 语法错误:“namespace”
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\lineitem.h(7,14): error C2334: “{”的前面有意外标记；跳过明显的函数体
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\lineitem.h(20,9): error C2039: "LineItem": 不是 "Ui" 的成员
+  (编译源文件“chatdialog.cpp”)
+  C:\Qt2\5.14.2\llfcchat\loadingdlg.h(6,11):
+  参见“Ui”的声明
+  
+C:\Qt2\5.14.2\llfcchat\singleton.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\vcruntime_startup.h(15,1): error C2059: 语法错误:“字符串”
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\vcruntime_startup.h(15,1): error C2334: “{”的前面有意外标记；跳过明显的函数体
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\ucrt\corecrt_startup.h(19,1): error C2059: 语法错误:“字符串”
+  (编译源文件“chatdialog.cpp”)
+  
+  findsuccessdlg.cpp
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\ucrt\corecrt_startup.h(19,1): error C2334: “{”的前面有意外标记；跳过明显的函数体
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\ucrt\process.h(21,1): error C2059: 语法错误:“字符串”
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\ucrt\process.h(21,1): error C2334: “{”的前面有意外标记；跳过明显的函数体
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\thread(37,1): error C2059: 语法错误:“namespace”
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\thread(37,1): error C2334: “{”的前面有意外标记；跳过明显的函数体
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\mutex(29,1): error C2059: 语法错误:“namespace”
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\mutex(29,1): error C2334: “{”的前面有意外标记；跳过明显的函数体
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\ostream(25,1): error C2059: 语法错误:“namespace”
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\ostream(25,1): error C2334: “{”的前面有意外标记；跳过明显的函数体
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\istream(19,1): error C2059: 语法错误:“namespace”
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\istream(19,1): error C2334: “{”的前面有意外标记；跳过明显的函数体
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\iostream(18,1): error C2059: 语法错误:“namespace”
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\iostream(18,1): error C2334: “{”的前面有意外标记；跳过明显的函数体
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\singleton.h(16,7): error C2059: 语法错误:“using namespace”
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\singleton.h(16,20): error C2238: 意外的标记位于“;”之前
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\singleton.h(16,20): error C1003: 错误计数超过 100；正在停止编译
+  (编译源文件“chatdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\findfaildlg.cpp(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+C:\Qt2\5.14.2\llfcchat\chatuserlist.cpp(62,9): error C2143: 语法错误: 缺少“)”(在“return”的前面)
+C:\Qt2\5.14.2\llfcchat\chatuserlist.cpp(62,9): error C2143: 语法错误: 缺少“;”(在“return”的前面)
+C:\Qt2\5.14.2\llfcchat\chatuserlist.cpp(29,72): error C1075: “{”: 未找到匹配令牌
+C:\Qt2\5.14.2\llfcchat\findsuccessdlg.cpp(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  friendinfopage.cpp
+  friendlabel.cpp
+C:\Qt2\5.14.2\llfcchat\friendlabel.cpp(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+C:\Qt2\5.14.2\llfcchat\chatpage.cpp(145,28): error C2065: “uuidString”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\chatpage.cpp(147,59): error C2065: “uuidString”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\chatpage.cpp(149,43): error C3536: “txt_msg”: 初始化之前无法使用
+C:\Qt2\5.14.2\llfcchat\chatpage.cpp(149,18): error C2664: “void ChatPage::sig_append_send_chat_msg(std::shared_ptr<TextChatData>)”: 无法将参数 1 从“int”转换为“std::shared_ptr<TextChatData>”
+  C:\Qt2\5.14.2\llfcchat\chatpage.cpp(149,43):
+  “std::shared_ptr<TextChatData>::shared_ptr”: 没有重载函数可以转换所有参数类型
+  	C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\memory(1538,5):
+  	可能是“std::shared_ptr<TextChatData>::shared_ptr(std::nullptr_t) noexcept”
+  		C:\Qt2\5.14.2\llfcchat\chatpage.cpp(149,43):
+  		“std::shared_ptr<TextChatData>::shared_ptr(std::nullptr_t) noexcept”: 无法将参数 1 从“int”转换为“std::nullptr_t”
+  			C:\Qt2\5.14.2\llfcchat\chatpage.cpp(149,43):
+  			仅空指针常数可转换为 nullptr_t
+  	C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\memory(1633,5):
+  	或    “std::shared_ptr<TextChatData>::shared_ptr(std::unique_ptr<_Ux,_Dx> &&)”
+  	C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\memory(1609,5):
+  	或    “std::shared_ptr<TextChatData>::shared_ptr(std::shared_ptr<_Ty2> &&) noexcept”
+  	C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\memory(1599,5):
+  	或    “std::shared_ptr<TextChatData>::shared_ptr(const std::shared_ptr<_Ty2> &) noexcept”
+  	C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\memory(1589,5):
+  	或    “std::shared_ptr<TextChatData>::shared_ptr(std::shared_ptr<_Ty2> &&,TextChatData *) noexcept”
+  	C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\memory(1583,5):
+  	或    “std::shared_ptr<TextChatData>::shared_ptr(const std::shared_ptr<_Ty2> &,TextChatData *) noexcept”
+  	C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\memory(1578,5):
+  	或    “std::shared_ptr<TextChatData>::shared_ptr(std::nullptr_t,_Dx,_Alloc)”
+  	C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\memory(1572,5):
+  	或    “std::shared_ptr<TextChatData>::shared_ptr(std::nullptr_t,_Dx)”
+  	C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\memory(1566,5):
+  	或    “std::shared_ptr<TextChatData>::shared_ptr(_Ux *,_Dx,_Alloc)”
+  	C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.39.33519\include\memory(1558,5):
+  	或    “std::shared_ptr<TextChatData>::shared_ptr(_Ux *,_Dx)”
+  	C:\Qt2\5.14.2\llfcchat\chatpage.cpp(149,43):
+  	尝试匹配参数列表“(int)”时
+  C:\Qt2\5.14.2\llfcchat\chatpage.h(33,10):
+  参见“ChatPage::sig_append_send_chat_msg”的声明
+  C:\Qt2\5.14.2\llfcchat\chatpage.cpp(149,18):
+  尝试匹配参数列表“(int)”时
+  
+  global.cpp
+C:\Qt2\5.14.2\llfcchat\global.cpp(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+C:\Qt2\5.14.2\llfcchat\global.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“global.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“clickedbtn.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“clickedlabel.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“conuseritem.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\chatview.cpp(54,41): warning C4100: “item”: 未引用的形参
+C:\Qt2\5.14.2\llfcchat\chatview.cpp(59,57): warning C4100: “item”: 未引用的形参
+C:\Qt2\5.14.2\llfcchat\chatview.cpp(59,40): warning C4100: “before”: 未引用的形参
+C:\Qt2\5.14.2\llfcchat\chatview.cpp(99,40): warning C4100: “event”: 未引用的形参
+C:\Qt2\5.14.2\llfcchat\chatview.cpp(108,47): warning C4100: “max”: 未引用的形参
+C:\Qt2\5.14.2\llfcchat\global.h(102,19): error C2059: 语法错误:“,”
+  (编译源文件“clickedbtn.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\chatview.cpp(108,38): warning C4100: “min”: 未引用的形参
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2143: 语法错误: 缺少“;”(在“}”的前面)
+  (编译源文件“clickedbtn.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2238: 意外的标记位于“;”之前
+  (编译源文件“clickedbtn.cpp”)
+  
+  grouptipitem.cpp
+C:\Qt2\5.14.2\llfcchat\global.h(102,19): error C2059: 语法错误:“,”
+  (编译源文件“clickedlabel.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2143: 语法错误: 缺少“;”(在“}”的前面)
+  (编译源文件“clickedlabel.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2238: 意外的标记位于“;”之前
+  (编译源文件“clickedlabel.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“contactuserlist.cpp”)
+  
+  httpmgr.cpp
+  imagecropperlabel.cpp
+C:\Qt2\5.14.2\llfcchat\global.h(102,19): error C2059: 语法错误:“,”
+  (编译源文件“conuseritem.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2143: 语法错误: 缺少“;”(在“}”的前面)
+  (编译源文件“conuseritem.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2238: 意外的标记位于“;”之前
+  (编译源文件“conuseritem.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(10,22): error C2061: 语法错误: 标识符“ListItemType”
+  (编译源文件“conuseritem.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(12,18): error C3646: “GetItemType”: 未知重写说明符
+  (编译源文件“conuseritem.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(12,29): error C2059: 语法错误:“(”
+  (编译源文件“conuseritem.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(12,31): error C2238: 意外的标记位于“;”之前
+  (编译源文件“conuseritem.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(16,18): error C3646: “_itemType”: 未知重写说明符
+  (编译源文件“conuseritem.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(16,27): error C4430: 缺少类型说明符 - 假定为 int。注意: C++ 不支持默认 int
+  (编译源文件“conuseritem.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\httpmgr.cpp(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+C:\Qt2\5.14.2\llfcchat\singleton.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“httpmgr.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(102,19): error C2059: 语法错误:“,”
+  (编译源文件“contactuserlist.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2143: 语法错误: 缺少“;”(在“}”的前面)
+  (编译源文件“contactuserlist.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2238: 意外的标记位于“;”之前
+  (编译源文件“contactuserlist.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(10,22): error C2061: 语法错误: 标识符“ListItemType”
+  (编译源文件“contactuserlist.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(12,18): error C3646: “GetItemType”: 未知重写说明符
+  (编译源文件“contactuserlist.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(12,29): error C2059: 语法错误:“(”
+  (编译源文件“contactuserlist.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(12,31): error C2238: 意外的标记位于“;”之前
+  (编译源文件“contactuserlist.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(16,18): error C3646: “_itemType”: 未知重写说明符
+  (编译源文件“contactuserlist.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(16,27): error C4430: 缺少类型说明符 - 假定为 int。注意: C++ 不支持默认 int
+  (编译源文件“contactuserlist.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“friendlabel.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\conuseritem.cpp(9,17): error C2653: “ListItemType”: 不是类或命名空间名称
+C:\Qt2\5.14.2\llfcchat\conuseritem.cpp(9,31): error C2065: “CONTACT_USER_ITEM”: 未声明的标识符
+  listitembase.cpp
+C:\Qt2\5.14.2\llfcchat\singleton.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“contactuserlist.cpp”)
+  
+  loadingdlg.cpp
+C:\Qt2\5.14.2\llfcchat\global.h(102,19): error C2059: 语法错误:“,”
+  (编译源文件“friendlabel.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2143: 语法错误: 缺少“;”(在“}”的前面)
+  (编译源文件“friendlabel.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2238: 意外的标记位于“;”之前
+  (编译源文件“friendlabel.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\loadingdlg.cpp(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+C:\Qt2\5.14.2\llfcchat\friendlabel.cpp(29,36): error C2065: “textWidth”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\friendlabel.cpp(31,26): error C2065: “textHeight”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\contactuserlist.cpp(25,51): error C2059: 语法错误:“)”
+C:\Qt2\5.14.2\llfcchat\contactuserlist.cpp(28,44): error C2059: 语法错误:“)”
+C:\Qt2\5.14.2\llfcchat\contactuserlist.cpp(51,35): error C2653: “ListItemType”: 不是类或命名空间名称
+C:\Qt2\5.14.2\llfcchat\contactuserlist.cpp(51,49): error C2065: “APPLY_FRIEND_ITEM”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\contactuserlist.cpp(61,30): error C2001: 常量中有换行符
+C:\Qt2\5.14.2\llfcchat\contactuserlist.cpp(62,5): error C2146: 语法错误: 缺少“)”(在标识符“_groupitem”的前面)
+C:\Qt2\5.14.2\llfcchat\contactuserlist.cpp(62,5): error C2146: 语法错误: 缺少“;”(在标识符“_groupitem”的前面)
+C:\Qt2\5.14.2\llfcchat\contactuserlist.cpp(147,9): error C2143: 语法错误: 缺少“)”(在“return”的前面)
+  logindialog.cpp
+C:\Qt2\5.14.2\llfcchat\contactuserlist.cpp(147,9): error C2143: 语法错误: 缺少“;”(在“return”的前面)
+C:\Qt2\5.14.2\llfcchat\contactuserlist.cpp(153,23): error C2601: “ContactUserList::slot_item_clicked”: 本地函数定义是非法的
+  C:\Qt2\5.14.2\llfcchat\contactuserlist.cpp(112,72):
+  此行有一个“{”没有匹配项
+  
+C:\Qt2\5.14.2\llfcchat\contactuserlist.cpp(194,23): error C2601: “ContactUserList::slot_add_auth_firend”: 本地函数定义是非法的
+  C:\Qt2\5.14.2\llfcchat\contactuserlist.cpp(112,72):
+  此行有一个“{”没有匹配项
+  
+C:\Qt2\5.14.2\llfcchat\contactuserlist.cpp(219,23): error C2601: “ContactUserList::slot_auth_rsp”: 本地函数定义是非法的
+  C:\Qt2\5.14.2\llfcchat\contactuserlist.cpp(112,72):
+  此行有一个“{”没有匹配项
+  
+C:\Qt2\5.14.2\llfcchat\contactuserlist.cpp(112,72): error C1075: “{”: 未找到匹配令牌
+C:\Qt2\5.14.2\llfcchat\global.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“findsuccessdlg.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\logindialog.cpp(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  main.cpp
+C:\Qt2\5.14.2\llfcchat\main.cpp(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+C:\Qt2\5.14.2\llfcchat\mainwindow.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“main.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(102,19): error C2059: 语法错误:“,”
+  (编译源文件“global.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2143: 语法错误: 缺少“;”(在“}”的前面)
+  (编译源文件“global.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2238: 意外的标记位于“;”之前
+  (编译源文件“global.cpp”)
+  
+  mainwindow.cpp
+  messagetextedit.cpp
+C:\Qt2\5.14.2\llfcchat\global.h(102,19): error C2059: 语法错误:“,”
+  (编译源文件“findsuccessdlg.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2143: 语法错误: 缺少“;”(在“}”的前面)
+  (编译源文件“findsuccessdlg.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2238: 意外的标记位于“;”之前
+  (编译源文件“findsuccessdlg.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\findsuccessdlg.cpp(16,49): error C2065: “app_path”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\findsuccessdlg.cpp(41,4): error C2065: “applyFriend”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\findsuccessdlg.cpp(42,4): error C2065: “applyFriend”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\findsuccessdlg.cpp(43,4): error C2065: “applyFriend”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\mainwindow.cpp(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+C:\Qt2\5.14.2\llfcchat\mainwindow.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“mainwindow.cpp”)
+  
+  picturebubble.cpp
+  registerdialog.cpp
+C:\Qt2\5.14.2\llfcchat\registerdialog.cpp(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+C:\Qt2\5.14.2\llfcchat\global.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“httpmgr.cpp”)
+  
+  resetdialog.cpp
+C:\Qt2\5.14.2\llfcchat\resetdialog.cpp(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+C:\Qt2\5.14.2\llfcchat\global.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“grouptipitem.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“listitembase.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(102,19): error C2059: 语法错误:“,”
+  (编译源文件“grouptipitem.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2143: 语法错误: 缺少“;”(在“}”的前面)
+  (编译源文件“grouptipitem.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2238: 意外的标记位于“;”之前
+  (编译源文件“grouptipitem.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(10,22): error C2061: 语法错误: 标识符“ListItemType”
+  (编译源文件“grouptipitem.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(12,18): error C3646: “GetItemType”: 未知重写说明符
+  (编译源文件“grouptipitem.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(12,29): error C2059: 语法错误:“(”
+  (编译源文件“grouptipitem.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(12,31): error C2238: 意外的标记位于“;”之前
+  (编译源文件“grouptipitem.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(16,18): error C3646: “_itemType”: 未知重写说明符
+  (编译源文件“grouptipitem.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(16,27): error C4430: 缺少类型说明符 - 假定为 int。注意: C++ 不支持默认 int
+  (编译源文件“grouptipitem.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\grouptipitem.cpp(8,17): error C2653: “ListItemType”: 不是类或命名空间名称
+C:\Qt2\5.14.2\llfcchat\grouptipitem.cpp(8,31): error C2065: “GROUP_TIP_ITEM”: 未声明的标识符
+  searchlist.cpp
+C:\Qt2\5.14.2\llfcchat\global.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“main.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\searchlist.cpp(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+C:\Qt2\5.14.2\llfcchat\searchlist.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“logindialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(102,19): error C2059: 语法错误:“,”
+  (编译源文件“httpmgr.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2143: 语法错误: 缺少“;”(在“}”的前面)
+  (编译源文件“httpmgr.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2238: 意外的标记位于“;”之前
+  (编译源文件“httpmgr.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\httpmgr.cpp(12,5): error C2065: “request”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\httpmgr.cpp(13,5): error C2065: “request”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\httpmgr.cpp(15,43): error C2065: “request”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\httpmgr.cpp(20,18): error C2065: “self”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\httpmgr.cpp(26,23): error C2065: “reply”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\httpmgr.cpp(29,14): error C3927: "->": 非函数声明符后不允许尾随返回类型
+C:\Qt2\5.14.2\llfcchat\httpmgr.cpp(29,20): error C3613: “->”后缺少返回类型(假定为“int”)
+C:\Qt2\5.14.2\llfcchat\httpmgr.cpp(29,35): error C4430: 缺少类型说明符 - 假定为 int。注意: C++ 不支持默认 int
+C:\Qt2\5.14.2\llfcchat\httpmgr.cpp(29,20): error C2146: 语法错误: 缺少“;”(在标识符“sig_http_finish”的前面)
+C:\Qt2\5.14.2\llfcchat\httpmgr.cpp(30,9): error C3927: "->": 非函数声明符后不允许尾随返回类型
+C:\Qt2\5.14.2\llfcchat\httpmgr.cpp(30,16): error C3613: “->”后缺少返回类型(假定为“int”)
+C:\Qt2\5.14.2\llfcchat\httpmgr.cpp(30,27): error C4430: 缺少类型说明符 - 假定为 int。注意: C++ 不支持默认 int
+C:\Qt2\5.14.2\llfcchat\httpmgr.cpp(30,16): error C2146: 语法错误: 缺少“;”(在标识符“deleteLater”的前面)
+C:\Qt2\5.14.2\llfcchat\httpmgr.cpp(31,9): error C2059: 语法错误:“return”
+C:\Qt2\5.14.2\llfcchat\httpmgr.cpp(32,5): error C2059: 语法错误:“}”
+C:\Qt2\5.14.2\llfcchat\httpmgr.cpp(32,5): error C2143: 语法错误: 缺少“;”(在“}”的前面)
+C:\Qt2\5.14.2\llfcchat\httpmgr.cpp(32,6): error C2059: 语法错误:“)”
+C:\Qt2\5.14.2\llfcchat\httpmgr.cpp(33,1): error C2059: 语法错误:“}”
+C:\Qt2\5.14.2\llfcchat\httpmgr.cpp(33,1): error C2143: 语法错误: 缺少“;”(在“}”的前面)
+C:\Qt2\5.14.2\llfcchat\httpmgr.cpp(36,1): error C2143: 语法错误: 缺少“;”(在“{”的前面)
+C:\Qt2\5.14.2\llfcchat\httpmgr.cpp(36,1): error C2447: “{”: 缺少函数标题(是否是老式的形式表?)
+  statewidget.cpp
+C:\Qt2\5.14.2\llfcchat\statewidget.cpp(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+C:\Qt2\5.14.2\llfcchat\global.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“mainwindow.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(102,19): error C2059: 语法错误:“,”
+  (编译源文件“listitembase.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2143: 语法错误: 缺少“;”(在“}”的前面)
+  (编译源文件“listitembase.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2238: 意外的标记位于“;”之前
+  (编译源文件“listitembase.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(10,22): error C2061: 语法错误: 标识符“ListItemType”
+  (编译源文件“listitembase.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(12,18): error C3646: “GetItemType”: 未知重写说明符
+  (编译源文件“listitembase.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(12,29): error C2059: 语法错误:“(”
+  (编译源文件“listitembase.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(12,31): error C2238: 意外的标记位于“;”之前
+  (编译源文件“listitembase.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(16,18): error C3646: “_itemType”: 未知重写说明符
+  (编译源文件“listitembase.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.h(16,27): error C4430: 缺少类型说明符 - 假定为 int。注意: C++ 不支持默认 int
+  (编译源文件“listitembase.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“picturebubble.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“registerdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(102,19): error C2059: 语法错误:“,”
+  (编译源文件“logindialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(102,19): error C2059: 语法错误:“,”
+  (编译源文件“main.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2143: 语法错误: 缺少“;”(在“}”的前面)
+  (编译源文件“logindialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2143: 语法错误: 缺少“;”(在“}”的前面)
+  (编译源文件“main.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2238: 意外的标记位于“;”之前
+  (编译源文件“logindialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2238: 意外的标记位于“;”之前
+  (编译源文件“main.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.cpp(11,32): error C2065: “ListItemType”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\listitembase.cpp(11,45): error C2146: 语法错误: 缺少“)”(在标识符“itemType”的前面)
+C:\Qt2\5.14.2\llfcchat\listitembase.cpp(12,1): error C2143: 语法错误: 缺少“;”(在“{”的前面)
+C:\Qt2\5.14.2\llfcchat\listitembase.cpp(12,1): error C2447: “{”: 缺少函数标题(是否是老式的形式表?)
+C:\Qt2\5.14.2\llfcchat\listitembase.cpp(16,28): error C2039: "GetItemType": 不是 "ListItemBase" 的成员
+  C:\Qt2\5.14.2\llfcchat\listitembase.h(5,7):
+  参见“ListItemBase”的声明
+  
+C:\Qt2\5.14.2\llfcchat\listitembase.cpp(16,39): error C4430: 缺少类型说明符 - 假定为 int。注意: C++ 不支持默认 int
+C:\Qt2\5.14.2\llfcchat\listitembase.cpp(16,28): error C2146: 语法错误: 缺少“;”(在标识符“GetItemType”的前面)
+C:\Qt2\5.14.2\llfcchat\listitembase.cpp(17,1): error C2143: 语法错误: 缺少“;”(在“{”的前面)
+C:\Qt2\5.14.2\llfcchat\listitembase.cpp(17,1): error C2447: “{”: 缺少函数标题(是否是老式的形式表?)
+  tcpmgr.cpp
+C:\Qt2\5.14.2\llfcchat\global.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“resetdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+C:\Qt2\5.14.2\llfcchat\singleton.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“logindialog.cpp”)
+  
+  textbubble.cpp
+C:\Qt2\5.14.2\llfcchat\global.h(102,19): error C2059: 语法错误:“,”
+  (编译源文件“mainwindow.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2143: 语法错误: 缺少“;”(在“}”的前面)
+  (编译源文件“mainwindow.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2238: 意外的标记位于“;”之前
+  (编译源文件“mainwindow.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(102,19): error C2059: 语法错误:“,”
+  (编译源文件“picturebubble.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2143: 语法错误: 缺少“;”(在“}”的前面)
+  (编译源文件“picturebubble.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2238: 意外的标记位于“;”之前
+  (编译源文件“picturebubble.cpp”)
+  
+  timerbtn.cpp
+C:\Qt2\5.14.2\llfcchat\global.h(102,19): error C2059: 语法错误:“,”
+  (编译源文件“registerdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2143: 语法错误: 缺少“;”(在“}”的前面)
+  (编译源文件“registerdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2238: 意外的标记位于“;”之前
+  (编译源文件“registerdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“messagetextedit.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\timerbtn.cpp(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  userdata.cpp
+C:\Qt2\5.14.2\llfcchat\chatdialog.h(44,16): error C3646: “_mode”: 未知重写说明符
+  (编译源文件“main.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\chatdialog.h(44,21): error C4430: 缺少类型说明符 - 假定为 int。注意: C++ 不支持默认 int
+  (编译源文件“main.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\chatdialog.h(45,16): error C3646: “_state”: 未知重写说明符
+  (编译源文件“main.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\chatdialog.h(45,22): error C4430: 缺少类型说明符 - 假定为 int。注意: C++ 不支持默认 int
+  (编译源文件“main.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\main.cpp(25,52): error C2065: “app_path”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\main.cpp(26,50): error C2065: “fileName”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\logindialog.cpp(49,5): error C2065: “roundedPixmap”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\logindialog.cpp(50,23): error C2065: “roundedPixmap”: 未声明的标识符
+  userinfopage.cpp
+C:\Qt2\5.14.2\llfcchat\singleton.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“registerdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(102,19): error C2059: 语法错误:“,”
+  (编译源文件“resetdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2143: 语法错误: 缺少“;”(在“}”的前面)
+  (编译源文件“resetdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2238: 意外的标记位于“;”之前
+  (编译源文件“resetdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\userinfopage.cpp(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+C:\Qt2\5.14.2\llfcchat\logindialog.cpp(132,18): error C2065: “regExp”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\global.h(102,19): error C2059: 语法错误:“,”
+  (编译源文件“messagetextedit.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2143: 语法错误: 缺少“;”(在“}”的前面)
+  (编译源文件“messagetextedit.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2238: 意外的标记位于“;”之前
+  (编译源文件“messagetextedit.cpp”)
+  
+  usermgr.cpp
+C:\Qt2\5.14.2\llfcchat\usermgr.cpp(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+C:\Qt2\5.14.2\llfcchat\chatdialog.h(44,16): error C3646: “_mode”: 未知重写说明符
+  (编译源文件“mainwindow.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\chatdialog.h(44,21): error C4430: 缺少类型说明符 - 假定为 int。注意: C++ 不支持默认 int
+  (编译源文件“mainwindow.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\chatdialog.h(45,16): error C3646: “_state”: 未知重写说明符
+  (编译源文件“mainwindow.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\chatdialog.h(45,22): error C4430: 缺少类型说明符 - 假定为 int。注意: C++ 不支持默认 int
+  (编译源文件“mainwindow.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\singleton.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“mainwindow.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\singleton.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“resetdialog.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\registerdialog.cpp(84,28): error C2001: 常量中有换行符
+C:\Qt2\5.14.2\llfcchat\registerdialog.cpp(86,1): error C2969: 语法错误:“;”: 成员函数定义应以“}”结尾
+C:\Qt2\5.14.2\llfcchat\registerdialog.cpp(78,12): error C2065: “_countdown”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\registerdialog.cpp(79,13): error C2065: “_countdown_timer”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\registerdialog.cpp(80,18): error C2352: “RegisterDialog::sigSwitchLogin”: 调用非静态成员函数需要一个对象
+  C:\Qt2\5.14.2\llfcchat\registerdialog.h(51,10):
+  参见“RegisterDialog::sigSwitchLogin”的声明
+  
+C:\Qt2\5.14.2\llfcchat\registerdialog.cpp(83,9): error C2065: “_countdown”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\registerdialog.cpp(85,9): error C2146: 语法错误: 缺少“)”(在标识符“ui”的前面)
+C:\Qt2\5.14.2\llfcchat\registerdialog.cpp(85,9): error C2146: 语法错误: 缺少“;”(在标识符“ui”的前面)
+C:\Qt2\5.14.2\llfcchat\registerdialog.cpp(85,9): error C2065: “ui”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\registerdialog.cpp(86,6): error C2059: 语法错误:“)”
+C:\Qt2\5.14.2\llfcchat\registerdialog.cpp(89,18): error C2143: 语法错误: 缺少“;”(在“RegisterDialog::~RegisterDialog”的前面)
+C:\Qt2\5.14.2\llfcchat\registerdialog.cpp(89,1): error C1907: 无法从以前的错误中恢复；正在停止编译
+C:\Qt2\5.14.2\llfcchat\mainwindow.cpp(53,1): error C2447: “{”: 缺少函数标题(是否是老式的形式表?)
+C:\Qt2\5.14.2\llfcchat\mainwindow.cpp(81,1): error C2447: “{”: 缺少函数标题(是否是老式的形式表?)
+C:\Qt2\5.14.2\llfcchat\resetdialog.cpp(59,5): error C2065: “json_obj”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\resetdialog.cpp(61,41): error C2065: “json_obj”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\resetdialog.cpp(94,44): error C2001: 常量中有换行符
+C:\Qt2\5.14.2\llfcchat\resetdialog.cpp(95,9): error C2143: 语法错误: 缺少“)”(在“return”的前面)
+C:\Qt2\5.14.2\llfcchat\resetdialog.cpp(95,9): error C2143: 语法错误: 缺少“;”(在“return”的前面)
+C:\Qt2\5.14.2\llfcchat\resetdialog.cpp(114,18): error C2065: “regExp”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\resetdialog.cpp(133,30): error C2065: “email”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\resetdialog.cpp(138,36): error C4430: 缺少类型说明符 - 假定为 int。注意: C++ 不支持默认 int
+C:\Qt2\5.14.2\llfcchat\resetdialog.cpp(139,5): error C2059: 语法错误:“return”
+C:\Qt2\5.14.2\llfcchat\resetdialog.cpp(140,1): error C2059: 语法错误:“}”
+C:\Qt2\5.14.2\llfcchat\resetdialog.cpp(140,1): error C2143: 语法错误: 缺少“;”(在“}”的前面)
+C:\Qt2\5.14.2\llfcchat\resetdialog.cpp(143,1): error C2143: 语法错误: 缺少“;”(在“{”的前面)
+C:\Qt2\5.14.2\llfcchat\resetdialog.cpp(143,1): error C2447: “{”: 缺少函数标题(是否是老式的形式表?)
+C:\Qt2\5.14.2\llfcchat\resetdialog.cpp(146,46): error C2001: 常量中有换行符
+C:\Qt2\5.14.2\llfcchat\resetdialog.cpp(181,20): error C2001: 常量中有换行符
+C:\Qt2\5.14.2\llfcchat\resetdialog.cpp(181,16): error C1075: “{”: 未找到匹配令牌
+C:\Qt2\5.14.2\llfcchat\global.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“statewidget.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\singleton.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“tcpmgr.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qjsondocument.h(49,1): error C2059: 语法错误:“namespace”
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qjsondocument.h(49,24): error C2334: “{”的前面有意外标记；跳过明显的函数体
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qjsondocument.h(164,32): error C2039: "Parser": 不是 "QJsonPrivate" 的成员
+  (编译源文件“searchlist.cpp”)
+  C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qjsonvalue.h(53,11):
+  参见“QJsonPrivate”的声明
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qjsondocument.h(172,1): error C3412: “QTypeInfo<SearchList::QJsonDocument>”: 不能在当前范围内专用化模板
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qjsondocument.h(175,22): error C2804: 二进制“operator <<”的参数太多
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qjsondocument.h(179,28): error C2804: 二进制“operator <<”的参数太多
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qjsondocument.h(180,28): error C2804: 二进制“operator >>”的参数太多
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qnetworkrequest.h(188,1): error C3412: “QTypeInfo<SearchList::QNetworkRequest>”: 不能在当前范围内专用化模板
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qnetworkrequest.h(192,1): error C3412: “QMetaTypeId<SearchList::QNetworkRequest>”: 不能在当前范围内专用化模板
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qnetworkrequest.h(193,1): error C3412: “QMetaTypeId<SearchList::QNetworkRequest::RedirectPolicy>”: 不能在当前范围内专用化模板
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“tcpmgr.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qabstractsocket.h(240,1): error C2804: 二进制“operator |”的参数太多
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qabstractsocket.h(240,1): error C2333: “SearchList::operator |”: 函数声明中有错误；跳过函数体
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qabstractsocket.h(241,1): error C2804: 二进制“operator |”的参数太多
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qabstractsocket.h(241,1): error C2333: “SearchList::operator |”: 函数声明中有错误；跳过函数体
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qabstractsocket.h(244,25): error C2804: 二进制“operator <<”的参数太多
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qabstractsocket.h(245,25): error C2804: 二进制“operator <<”的参数太多
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qabstractsocket.h(250,1): error C3412: “QMetaTypeId<SearchList::QAbstractSocket::SocketState>”: 不能在当前范围内专用化模板
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qabstractsocket.h(251,1): error C3412: “QMetaTypeId<SearchList::QAbstractSocket::SocketError>”: 不能在当前范围内专用化模板
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qdatetime.h(178,42): error C3412: “QTypeInfo<SearchList::QDate>”: 不能在当前范围内专用化模板
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qdatetime.h(244,42): error C3412: “QTypeInfo<SearchList::QTime>”: 不能在当前范围内专用化模板
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qdatetime.h(424,1): error C3412: “QTypeInfo<SearchList::QDateTime>”: 不能在当前范围内专用化模板
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qdatetime.h(427,28): error C2804: 二进制“operator <<”的参数太多
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qdatetime.h(428,28): error C2804: 二进制“operator >>”的参数太多
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qdatetime.h(429,28): error C2804: 二进制“operator <<”的参数太多
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qdatetime.h(430,28): error C2804: 二进制“operator >>”的参数太多
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qdatetime.h(431,28): error C2804: 二进制“operator <<”的参数太多
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qdatetime.h(432,28): error C2804: 二进制“operator >>”的参数太多
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qdatetime.h(436,22): error C2804: 二进制“operator <<”的参数太多
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qdatetime.h(437,22): error C2804: 二进制“operator <<”的参数太多
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qdatetime.h(438,22): error C2804: 二进制“operator <<”的参数太多
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qssl.h(50,1): error C2059: 语法错误:“namespace”
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qssl.h(50,16): error C2334: “{”的前面有意外标记；跳过明显的函数体
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qssl.h(120,1): error C2653: “QSsl”: 不是类或命名空间名称
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qssl.h(120,1): error C2065: “enum_type”: 未声明的标识符
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qssl.h(120,1): error C2923: "QFlags": "enum_type" 不是参数 "Enum" 的有效 模板 类型参数
+  (编译源文件“searchlist.cpp”)
+  C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qssl.h(120,1):
+  参见“enum_type”的声明
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qssl.h(120,1): error C2061: 语法错误: 标识符“enum_type”
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qssl.h(120,1): error C2955: “QFlags”: 使用 类 模板 需要 模板 参数列表
+  (编译源文件“searchlist.cpp”)
+  C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qflags.h(89,7):
+  参见“QFlags”的声明
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qssl.h(120,1): error C2805: 二进制“operator |”的参数太少
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qssl.h(120,1): error C2333: “SearchList::operator |”: 函数声明中有错误；跳过函数体
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qssl.h(120,1): error C2059: 语法错误:“return”
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qssl.h(120,1): error C2238: 意外的标记位于“;”之前
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qssl.h(120,1): error C2143: 语法错误: 缺少“;”(在“|”的前面)
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\singleton.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“usermgr.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(102,19): error C2059: 语法错误:“,”
+  (编译源文件“statewidget.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2143: 语法错误: 缺少“;”(在“}”的前面)
+  (编译源文件“statewidget.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2238: 意外的标记位于“;”之前
+  (编译源文件“statewidget.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qssl.h(120,1): error C2127: “QIncompatibleFlag”: 非法初始化了含非常量表达式的“constexpr”实体
+  (编译源文件“searchlist.cpp”)
+  C:\Qt2\5.14.2\llfcchat\searchlist.h(13,7):
+  失败原因是类型“SearchList”不是有效的文本类型
+  C:\Qt2\5.14.2\llfcchat\searchlist.h(13,26):
+  类型“SearchList”不属于文本类型，因为其直接基类“QListWidget”不是文本类型
+  C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtWidgets\qlistwidget.h(218,6):
+  类型“QListWidget”不属于文本类型，因为其中包含用户定义的析构函数
+  C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtWidgets\qlistwidget.h(207,45):
+  类型“QListWidget”不属于文本类型，因为其直接基类“QListView”不是文本类型
+  C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtWidgets\qlistview.h(83,6):
+  类型“QListView”不属于文本类型，因为其中包含用户定义的析构函数
+  C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtWidgets\qlistview.h(52,43):
+  类型“QListView”不属于文本类型，因为其直接基类“QAbstractItemView”不是文本类型
+  C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtWidgets\qabstractitemview.h(128,6):
+  类型“QAbstractItemView”不属于文本类型，因为其中包含用户定义的析构函数
+  C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtWidgets\qabstractitemview.h(61,51):
+  类型“QAbstractItemView”不属于文本类型，因为其直接基类“QAbstractScrollArea”不是文本类型
+  C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtWidgets\qabstractscrollarea.h(65,6):
+  类型“QAbstractScrollArea”不属于文本类型，因为其中包含用户定义的析构函数
+  C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtWidgets\qabstractscrollarea.h(55,53):
+  类型“QAbstractScrollArea”不属于文本类型，因为其直接基类“QFrame”不是文本类型
+  C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtWidgets\qframe.h(65,6):
+  类型“QFrame”不属于文本类型，因为其中包含用户定义的析构函数
+  C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtWidgets\qframe.h(52,40):
+  类型“QFrame”不属于文本类型，因为其直接基类“QWidget”不是文本类型
+  C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtWidgets\qwidget.h(216,6):
+  类型“QWidget”不属于文本类型，因为其中包含用户定义的析构函数
+  C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtWidgets\qwidget.h(129,41):
+  类型“QWidget”不属于文本类型，因为其直接基类“QObject”不是文本类型
+  C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qobject.h(136,14):
+  类型“QObject”不属于文本类型，因为其中包含用户定义的析构函数
+  C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qobject.h(450,33):
+  类型“QObject”不属于文本类型，因为其数据成员“d_ptr”属于非文本类型“QScopedPointer<QObjectData,QScopedPointerDeleter<T>>”
+          with
+          [
+              T=QObjectData
+          ]
+  C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qscopedpointer.h(104,13):
+  类型“QScopedPointer<QObjectData,QScopedPointerDeleter<T>>”不属于文本类型，因为其中包含用户定义的析构函数
+          with
+          [
+              T=QObjectData
+          ]
+  C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qscopedpointer.h(96,7):
+  类型 "QScopedPointer<QObjectData,QScopedPointerDeleter<T>>" 不是文本类型，因为它不是聚合类型、结束类型，或者没有 constexpr 构造函数(非复制或移动构造函数)
+          with
+          [
+              T=QObjectData
+          ]
+  C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qobject.h(127,21):
+  类型 "QObject" 不是文本类型，因为它不是聚合类型、结束类型，或者没有 constexpr 构造函数(非复制或移动构造函数)
+  C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtWidgets\qwidget.h(129,57):
+  类型“QWidget”不属于文本类型，因为其直接基类“QPaintDevice”不是文本类型
+  C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtGui\qpaintdevice.h(72,14):
+  类型“QPaintDevice”不属于文本类型，因为其中包含用户定义的析构函数
+  C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtGui\qpaintdevice.h(54,20):
+  类型 "QPaintDevice" 不是文本类型，因为它不是聚合类型、结束类型，或者没有 constexpr 构造函数(非复制或移动构造函数)
+  C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtWidgets\qwidget.h(129,24):
+  类型 "QWidget" 不是文本类型，因为它不是聚合类型、结束类型，或者没有 constexpr 构造函数(非复制或移动构造函数)
+  C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtWidgets\qframe.h(52,24):
+  类型 "QFrame" 不是文本类型，因为它不是聚合类型、结束类型，或者没有 constexpr 构造函数(非复制或移动构造函数)
+  C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtWidgets\qabstractscrollarea.h(55,24):
+  类型 "QAbstractScrollArea" 不是文本类型，因为它不是聚合类型、结束类型，或者没有 constexpr 构造函数(非复制或移动构造函数)
+  C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtWidgets\qabstractitemview.h(61,24):
+  类型 "QAbstractItemView" 不是文本类型，因为它不是聚合类型、结束类型，或者没有 constexpr 构造函数(非复制或移动构造函数)
+  C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtWidgets\qlistview.h(52,24):
+  类型 "QListView" 不是文本类型，因为它不是聚合类型、结束类型，或者没有 constexpr 构造函数(非复制或移动构造函数)
+  C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtWidgets\qlistwidget.h(207,24):
+  类型 "QListWidget" 不是文本类型，因为它不是聚合类型、结束类型，或者没有 constexpr 构造函数(非复制或移动构造函数)
+  C:\Qt2\5.14.2\llfcchat\searchlist.h(13,7):
+  类型 "SearchList" 不是文本类型，因为它不是聚合类型、结束类型，或者没有 constexpr 构造函数(非复制或移动构造函数)
+  
+C:\Qt2\5.14.2\llfcchat\searchlist.h(46,1): error C2059: 语法错误:“private”
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\searchlist.h(53,1): error C2059: 语法错误:“private”
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\searchlist.h(56,1): error C2059: 语法错误:“public”
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qssl.h(120,1): error C2146: 语法错误: 缺少“)”(在标识符“f1”的前面)
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qssl.h(120,1): error C2143: 语法错误: 缺少“;”(在“{”的前面)
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qssl.h(120,1): error C2447: “{”: 缺少函数标题(是否是老式的形式表?)
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qsslcertificate.h(87,49): error C2653: “QSsl”: 不是类或命名空间名称
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qsslcertificate.h(87,55): error C2061: 语法错误: 标识符“EncodingFormat”
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qsslcertificate.h(88,69): error C2653: “QSsl”: 不是类或命名空间名称
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qsslcertificate.h(88,75): error C2061: 语法错误: 标识符“EncodingFormat”
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qsslcertificate.h(116,23): error C2653: “QCryptographicHash”: 不是类或命名空间名称
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qsslcertificate.h(116,43): error C2061: 语法错误: 标识符“Algorithm”
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qsslcertificate.h(130,15): error C2653: “QSsl”: 不是类或命名空间名称
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qsslcertificate.h(130,21): error C2065: “AlternativeNameEntryType”: 未声明的标识符
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qsslcertificate.h(130,5): error C2923: "QMultiMap": "AlternativeNameEntryType" 不是参数 "Key" 的有效 模板 类型参数
+  (编译源文件“searchlist.cpp”)
+  C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qsslcertificate.h(130,21):
+  参见“AlternativeNameEntryType”的声明
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qsslcertificate.h(130,56): error C2955: “QMultiMap”: 使用 类 模板 需要 模板 参数列表
+  (编译源文件“searchlist.cpp”)
+  C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtCore\qmap.h(1180,7):
+  参见“QMultiMap”的声明
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qsslcertificate.h(143,30): error C2653: “QSsl”: 不是类或命名空间名称
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qsslcertificate.h(143,36): error C2061: 语法错误: 标识符“EncodingFormat”
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qsslcertificate.h(146,28): error C2653: “QSsl”: 不是类或命名空间名称
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qsslcertificate.h(146,34): error C2061: 语法错误: 标识符“EncodingFormat”
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qsslcertificate.h(148,33): error C2653: “QSsl”: 不是类或命名空间名称
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qsslcertificate.h(148,39): error C2061: 语法错误: 标识符“EncodingFormat”
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qsslsocket.h(67,44): error C2504: “QTcpSocket”: 未定义基类
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qsslsocket.h(89,72): error C2061: 语法错误: 标识符“OpenMode”
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qsslsocket.h(90,100): error C2061: 语法错误: 标识符“OpenMode”
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qsslsocket.h(91,56): error C2061: 语法错误: 标识符“SocketState”
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qsslsocket.h(94,11): error C2653: “QAbstractSocket”: 不是类或命名空间名称
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qsslsocket.h(94,5): error C2873: “connectToHost”: 符号不能用在 using 声明中
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qsslsocket.h(95,63): error C2061: 语法错误: 标识符“OpenMode”
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qsslsocket.h(98,34): error C2653: “QAbstractSocket”: 不是类或命名空间名称
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qsslsocket.h(98,51): error C2061: 语法错误: 标识符“SocketOption”
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qsslsocket.h(99,35): error C2653: “QAbstractSocket”: 不是类或命名空间名称
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qsslsocket.h(99,52): error C2061: 语法错误: 标识符“SocketOption”
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\5.14.2\msvc2017_64\include\QtNetwork\qsslsocket.h(99,52): error C1003: 错误计数超过 100；正在停止编译
+  (编译源文件“searchlist.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“textbubble.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“usermgr.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(102,19): error C2059: 语法错误:“,”
+  (编译源文件“tcpmgr.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2143: 语法错误: 缺少“;”(在“}”的前面)
+  (编译源文件“tcpmgr.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2238: 意外的标记位于“;”之前
+  (编译源文件“tcpmgr.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(102,19): error C2059: 语法错误:“,”
+  (编译源文件“textbubble.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2143: 语法错误: 缺少“;”(在“}”的前面)
+  (编译源文件“textbubble.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2238: 意外的标记位于“;”之前
+  (编译源文件“textbubble.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(37,16): error C2146: 语法错误: 缺少“)”(在标识符“_b_recv_pending”的前面)
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(37,16): error C2146: 语法错误: 缺少“;”(在标识符“_b_recv_pending”的前面)
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(39,54): error C2065: “messageBody”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(42,59): error C2065: “messageBody”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(45,8): error C2059: 语法错误:“}”
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(45,8): error C2143: 语法错误: 缺少“;”(在“}”的前面)
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(45,9): error C2059: 语法错误:“)”
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(54,27): error C2065: “_socket”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(56,40): error C2065: “_socket”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(60,29): error C3861: “sig_con_success”: 找不到标识符
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(67,29): error C3861: “sig_con_success”: 找不到标识符
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(71,29): error C3861: “sig_con_success”: 找不到标识符
+C:\Qt2\5.14.2\llfcchat\singleton.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“userinfopage.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(80,11): error C2761: “connect”: 不允许重新声明成员
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(83,27): error C2065: “_socket”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(86,10): error C2761: “connect”: 不允许重新声明成员
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(89,23): error C4430: 缺少类型说明符 - 假定为 int。注意: C++ 不支持默认 int
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(90,1): error C2059: 语法错误:“}”
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(90,1): error C2143: 语法错误: 缺少“;”(在“}”的前面)
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(92,31): error C2143: 语法错误: 缺少“;”(在“{”的前面)
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(92,31): error C2447: “{”: 缺少函数标题(是否是老式的形式表?)
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(102,22): error C2065: “ID_CHAT_LOGIN_RSP”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(113,9): error C2146: 语法错误: 缺少“)”(在标识符“QJsonObject”的前面)
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(113,9): error C2146: 语法错误: 缺少“;”(在标识符“QJsonObject”的前面)
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(113,31): error C2065: “jsonDoc”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(150,6): error C2059: 语法错误:“)”
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(153,2): error C3927: "->": 非函数声明符后不允许尾随返回类型
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(153,11): error C3484: 语法错误: 返回类型前应为“->”
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(153,12): error C3613: “->”后缺少返回类型(假定为“int”)
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(153,18): error C4430: 缺少类型说明符 - 假定为 int。注意: C++ 不支持默认 int
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(153,12): error C2146: 语法错误: 缺少“;”(在标识符“insert”的前面)
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(153,82): error C2143: 语法错误: 缺少“;”(在“{”的前面)
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(153,82): error C2143: 语法错误: 缺少“)”(在“;”的前面)
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(153,82): error C2447: “{”: 缺少函数标题(是否是老式的形式表?)
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(164,25): error C2065: “jsonDoc”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(166,3): error C2059: 语法错误:“if”
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(166,35): error C2143: 语法错误: 缺少“;”(在“{”的前面)
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(166,35): error C2447: “{”: 缺少函数标题(是否是老式的形式表?)
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(175,3): error C2059: 语法错误:“if”
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(175,35): error C2143: 语法错误: 缺少“;”(在“{”的前面)
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(175,35): error C2447: “{”: 缺少函数标题(是否是老式的形式表?)
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(184,41): error C4430: 缺少类型说明符 - 假定为 int。注意: C++ 不支持默认 int
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(184,29): error C2440: “初始化”: 无法从“std::shared_ptr<SearchInfo>”转换为“int”
+  C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(184,29):
+  没有可用于执行该转换的用户定义的转换运算符，或者无法调用该运算符
+  
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(185,3): error C2059: 语法错误:“}”
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(185,3): error C2143: 语法错误: 缺少“;”(在“}”的前面)
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(185,4): error C2059: 语法错误:“)”
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(187,2): error C3927: "->": 非函数声明符后不允许尾随返回类型
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(187,11): error C3484: 语法错误: 返回类型前应为“->”
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(187,12): error C3613: “->”后缺少返回类型(假定为“int”)
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(187,18): error C4430: 缺少类型说明符 - 假定为 int。注意: C++ 不支持默认 int
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(187,2): error C2086: “int _handlers”: 重定义
+  C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(153,2):
+  参见“_handlers”的声明
+  
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(187,12): error C2146: 语法错误: 缺少“;”(在标识符“insert”的前面)
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(187,88): error C2143: 语法错误: 缺少“;”(在“{”的前面)
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(187,88): error C2143: 语法错误: 缺少“)”(在“;”的前面)
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(187,88): error C2447: “{”: 缺少函数标题(是否是老式的形式表?)
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(198,15): error C2374: “jsonObj”: 重定义；多次初始化
+  C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(164,15):
+  参见“jsonObj”的声明
+  
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(198,25): error C2065: “jsonDoc”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(200,3): error C2059: 语法错误:“if”
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(200,35): error C2143: 语法错误: 缺少“;”(在“{”的前面)
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(200,35): error C2447: “{”: 缺少函数标题(是否是老式的形式表?)
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(208,7): error C2374: “err”: 重定义；多次初始化
+  C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(174,7):
+  参见“err”的声明
+  
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(209,3): error C2059: 语法错误:“if”
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(209,35): error C2143: 语法错误: 缺少“;”(在“{”的前面)
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(209,35): error C2447: “{”: 缺少函数标题(是否是老式的形式表?)
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(226,35): error C4430: 缺少类型说明符 - 假定为 int。注意: C++ 不支持默认 int
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(226,24): error C2440: “初始化”: 无法从“std::shared_ptr<AddFriendApply>”转换为“int”
+  C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(226,24):
+  没有可用于执行该转换的用户定义的转换运算符，或者无法调用该运算符
+  
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(227,3): error C2059: 语法错误:“}”
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(227,3): error C2143: 语法错误: 缺少“;”(在“}”的前面)
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(227,4): error C2059: 语法错误:“)”
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(229,5): error C3927: "->": 非函数声明符后不允许尾随返回类型
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(229,14): error C3484: 语法错误: 返回类型前应为“->”
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(229,15): error C3613: “->”后缺少返回类型(假定为“int”)
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(229,21): error C4430: 缺少类型说明符 - 假定为 int。注意: C++ 不支持默认 int
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(229,5): error C2086: “int _handlers”: 重定义
+  C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(153,2):
+  参见“_handlers”的声明
+  
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(229,15): error C2146: 语法错误: 缺少“;”(在标识符“insert”的前面)
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(229,92): error C2143: 语法错误: 缺少“;”(在“{”的前面)
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(229,92): error C2143: 语法错误: 缺少“)”(在“;”的前面)
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(229,92): error C2447: “{”: 缺少函数标题(是否是老式的形式表?)
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(240,21): error C2374: “jsonObj”: 重定义；多次初始化
+  C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(164,15):
+  参见“jsonObj”的声明
+  
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(240,31): error C2065: “jsonDoc”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(241,9): error C2059: 语法错误:“if”
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(241,41): error C2143: 语法错误: 缺少“;”(在“{”的前面)
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(241,41): error C2447: “{”: 缺少函数标题(是否是老式的形式表?)
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(247,13): error C2374: “err”: 重定义；多次初始化
+  C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(174,7):
+  参见“err”的声明
+  
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(248,9): error C2059: 语法错误:“if”
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(248,41): error C2143: 语法错误: 缺少“;”(在“{”的前面)
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(248,41): error C2447: “{”: 缺少函数标题(是否是老式的形式表?)
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(253,13): error C2374: “from_uid”: 重定义；多次初始化
+  C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(215,14):
+  参见“from_uid”的声明
+  
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(254,17): error C2374: “name”: 重定义；多次初始化
+  C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(216,18):
+  参见“name”的声明
+  
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(255,17): error C2374: “nick”: 重定义；多次初始化
+  C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(219,18):
+  参见“nick”的声明
+  
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(256,17): error C2374: “icon”: 重定义；多次初始化
+  C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(218,18):
+  参见“icon”的声明
+  
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(257,13): error C2374: “sex”: 重定义；多次初始化
+  C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(220,14):
+  参见“sex”的声明
+  
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(262,43): error C4430: 缺少类型说明符 - 假定为 int。注意: C++ 不支持默认 int
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(262,33): error C2440: “初始化”: 无法从“std::shared_ptr<AuthInfo>”转换为“int”
+  C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(262,33):
+  没有可用于执行该转换的用户定义的转换运算符，或者无法调用该运算符
+  
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(263,9): error C2059: 语法错误:“}”
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(263,9): error C2143: 语法错误: 缺少“;”(在“}”的前面)
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(263,10): error C2059: 语法错误:“)”
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(265,5): error C3927: "->": 非函数声明符后不允许尾随返回类型
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(265,14): error C3484: 语法错误: 返回类型前应为“->”
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(265,15): error C3613: “->”后缺少返回类型(假定为“int”)
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(265,21): error C4430: 缺少类型说明符 - 假定为 int。注意: C++ 不支持默认 int
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(265,5): error C2086: “int _handlers”: 重定义
+  C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(153,2):
+  参见“_handlers”的声明
+  
+C:\Qt2\5.14.2\llfcchat\tcpmgr.cpp(265,5): error C1003: 错误计数超过 100；正在停止编译
+C:\Qt2\5.14.2\llfcchat\global.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  (编译源文件“userinfopage.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(102,19): error C2059: 语法错误:“,”
+  (编译源文件“usermgr.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2143: 语法错误: 缺少“;”(在“}”的前面)
+  (编译源文件“usermgr.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2238: 意外的标记位于“;”之前
+  (编译源文件“usermgr.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(102,19): error C2059: 语法错误:“,”
+  (编译源文件“userinfopage.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2143: 语法错误: 缺少“;”(在“}”的前面)
+  (编译源文件“userinfopage.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\global.h(108,1): error C2238: 意外的标记位于“;”之前
+  (编译源文件“userinfopage.cpp”)
+  
+C:\Qt2\5.14.2\llfcchat\usermgr.cpp(52,21): error C2065: “value”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\usermgr.cpp(53,21): error C2065: “value”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\usermgr.cpp(54,21): error C2065: “value”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\usermgr.cpp(55,21): error C2065: “value”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\usermgr.cpp(56,20): error C2065: “value”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\usermgr.cpp(57,20): error C2065: “value”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\usermgr.cpp(58,23): error C2065: “value”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\usermgr.cpp(59,49): error C3536: “uid”: 初始化之前无法使用
+C:\Qt2\5.14.2\llfcchat\usermgr.cpp(59,54): error C3536: “name”: 初始化之前无法使用
+C:\Qt2\5.14.2\llfcchat\usermgr.cpp(60,28): error C3536: “desc”: 初始化之前无法使用
+C:\Qt2\5.14.2\llfcchat\usermgr.cpp(60,34): error C3536: “icon”: 初始化之前无法使用
+C:\Qt2\5.14.2\llfcchat\usermgr.cpp(60,40): error C3536: “nick”: 初始化之前无法使用
+C:\Qt2\5.14.2\llfcchat\usermgr.cpp(60,46): error C3536: “sex”: 初始化之前无法使用
+C:\Qt2\5.14.2\llfcchat\usermgr.cpp(60,51): error C3536: “status”: 初始化之前无法使用
+C:\Qt2\5.14.2\llfcchat\usermgr.cpp(63,1): error C2059: 语法错误:“}”
+C:\Qt2\5.14.2\llfcchat\usermgr.cpp(63,1): error C2143: 语法错误: 缺少“;”(在“}”的前面)
+C:\Qt2\5.14.2\llfcchat\usermgr.cpp(65,50): error C2143: 语法错误: 缺少“;”(在“{”的前面)
+C:\Qt2\5.14.2\llfcchat\usermgr.cpp(65,50): error C2447: “{”: 缺少函数标题(是否是老式的形式表?)
+C:\Qt2\5.14.2\llfcchat\usermgr.cpp(80,1): error C2059: 语法错误:“}”
+C:\Qt2\5.14.2\llfcchat\usermgr.cpp(80,1): error C2143: 语法错误: 缺少“;”(在“}”的前面)
+C:\Qt2\5.14.2\llfcchat\usermgr.cpp(83,1): error C2143: 语法错误: 缺少“;”(在“{”的前面)
+C:\Qt2\5.14.2\llfcchat\usermgr.cpp(83,1): error C2447: “{”: 缺少函数标题(是否是老式的形式表?)
+C:\Qt2\5.14.2\llfcchat\usermgr.cpp(176,41): warning C4267: “=”: 从“size_t”转换到“int”，可能丢失数据
+C:\Qt2\5.14.2\llfcchat\usermgr.cpp(192,44): warning C4267: “=”: 从“size_t”转换到“int”，可能丢失数据
+C:\Qt2\5.14.2\llfcchat\userinfopage.cpp(56,16): error C2001: 常量中有换行符
+C:\Qt2\5.14.2\llfcchat\userinfopage.cpp(57,26): error C2143: 语法错误: 缺少“)”(在“QMessageBox::Ok”的前面)
+C:\Qt2\5.14.2\llfcchat\userinfopage.cpp(57,26): error C2143: 语法错误: 缺少“;”(在“QMessageBox::Ok”的前面)
+C:\Qt2\5.14.2\llfcchat\userinfopage.cpp(58,9): error C2059: 语法错误:“)”
+C:\Qt2\5.14.2\llfcchat\userinfopage.cpp(71,10): error C2065: “dir”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\userinfopage.cpp(72,14): error C2065: “dir”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\userinfopage.cpp(73,93): error C2001: 常量中有换行符
+C:\Qt2\5.14.2\llfcchat\userinfopage.cpp(77,20): error C2001: 常量中有换行符
+C:\Qt2\5.14.2\llfcchat\userinfopage.cpp(90,16): error C2001: 常量中有换行符
+C:\Qt2\5.14.2\llfcchat\userinfopage.cpp(93,21): error C2001: 常量中有换行符
+C:\Qt2\5.14.2\llfcchat\userinfopage.cpp(73,27): error C3688: 文本后缀“avatars”无效；未找到文文本运算符或文本运算符模板“operator """"avatars”
+C:\Qt2\5.14.2\llfcchat\userinfopage.cpp(74,26): error C2143: 语法错误: 缺少“;”(在“QMessageBox::warning”的前面)
+C:\Qt2\5.14.2\llfcchat\userinfopage.cpp(78,14): error C2143: 语法错误: 缺少“)”(在“;”的前面)
+C:\Qt2\5.14.2\llfcchat\userinfopage.cpp(83,24): error C2065: “dir”: 未声明的标识符
+C:\Qt2\5.14.2\llfcchat\userinfopage.cpp(91,10): error C2143: 语法错误: 缺少“)”(在“;”的前面)
+C:\Qt2\5.14.2\llfcchat\userinfopage.cpp(95,5): error C2143: 语法错误: 缺少“;”(在“}”的前面)
