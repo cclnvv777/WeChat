@@ -1,0 +1,43 @@
+# ========== 当前目录（C:\Qt2\5.14.2）无关文件/文件夹 忽略规则 ==========
+# Qt 安装相关文件
+5.14.2/
+Docs/
+Examples/
+Licenses/
+Tools/
+vcredist/
+installerResources/
+InstallationLog.txt
+MaintenanceTool.dat
+MaintenanceTool.exe
+MaintenanceTool.ini
+components.xml
+installer.dat
+network.xml
+
+# 编译目录（Debug/Release 产物）
+build-*/
+dist/
+
+# 压缩包/冗余文件
+llfcchat.zip
+Thumbs.db
+.DS_Store
+
+# ========== llfcchat 文件夹内部冗余文件 忽略规则 ==========
+llfcchat/*.o
+llfcchat/*.so
+llfcchat/*.dll
+llfcchat/*.exe
+llfcchat/*.pro.user
+llfcchat/*.pro.user.*
+llfcchat/*.qmake.stash
+llfcchat/Makefile
+llfcchat/Makefile.*
+llfcchat/build/
+llfcchat/bin/
+llfcchat/lib/
+llfcchat/obj/
+llfcchat/.qtcreator/
+llfcchat/.idea/
+llfcchat/.vscode/
